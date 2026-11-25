@@ -21,13 +21,13 @@ README/package presentation patch only.
 Production remote:
 
 ```text
-git@gitlab.com:fd.skyrealm/air-core.git
+<public-release-repository-url>
 ```
 
 Dev remote:
 
 ```text
-git@gitlab.com:fd.skyrealm/airlang.git
+<private-development-repository-url>
 ```
 
 ## Package Identities

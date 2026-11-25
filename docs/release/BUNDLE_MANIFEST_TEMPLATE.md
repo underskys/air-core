@@ -10,7 +10,7 @@ the actual bundle manifest so release tooling can validate it deterministically.
 ```json
 {
   "bundleKind": "core-release",
-  "repo": "git@gitlab.com:fd.skyrealm/air-core.git",
+  "repo": "https://example.com/air-core.git",
   "branch": "main",
   "commit": "<full git commit>",
   "dirtyTree": "no",

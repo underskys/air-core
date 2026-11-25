@@ -16,7 +16,7 @@ ABI, or language behavior.
 
 Repository:
 
-- `git@gitlab.com:fd.skyrealm/air-core.git`
+- `<public-release-repository-url>`
 - role: production/public release source.
 
 Branches:

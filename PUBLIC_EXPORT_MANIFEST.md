@@ -2,7 +2,7 @@
 
 - Source private commit: 19c04e0
 - Product: AIR
-- Public repository: git@gitlab.com:fd.skyrealm/air-verifier.git
+- Public repository: `air-core` (public release source)
 - npm package: air-verifier
 - Package version: 0.43.0-alpha.1
 - CLI binary: airc

@@ -42,7 +42,7 @@ function makeTempRoot() {
   }
   write(path.join(tempRoot, "review_artifacts", "templates", "BUNDLE_MANIFEST.json"), JSON.stringify({
     bundleKind: "core-release",
-    repo: "git@gitlab.com:fd.skyrealm/air-core.git",
+    repo: "https://example.com/air-core.git",
     branch: "main",
     commit: "<commit>",
     dirtyTree: "no",
