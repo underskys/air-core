@@ -1,0 +1,16 @@
+{
+  "version": "1.0.39",
+  "upstream": "WebAssembly/wabt",
+  "tag": "1.0.39",
+  "wasm2cSha256": "c58625569940e8d76d3b4d921865f98b147fbb980933744b81e33fb47b214598",
+  "runtimeGitBlobSha1": {
+    "wasm-rt.h": "bce33ce8eaab0250a2f53190b862632cab66a71a",
+    "wasm-rt-impl.h": "ed46b097211cb3cd1fab4bc9577cd962bb37b87a",
+    "wasm-rt-impl.c": "0cf0723a95de08b2ccdb8b2dfedd92e2bb60ac00",
+    "wasm-rt-mem-impl.c": "953c92dbe7ad1f2db1867684c698cebd360bb40c",
+    "wasm-rt-mem-impl-helper.inc": "63d10bc57e1303c6e262b0ad61df732010cf42cb",
+    "wasm-rt-exceptions.h": "9e95c196e749d9447dc623f1112088b0726fa5ab",
+    "wasm-rt-exceptions-impl.c": "73e97201c506540263f023a6f68c3747eb0e167d",
+    "wasm-rt-impl-tableops.inc": "76193028725c5267577554113ac416cd2406cd06"
+  }
+}

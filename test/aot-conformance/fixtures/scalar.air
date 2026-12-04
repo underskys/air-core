@@ -1,0 +1,43 @@
+module aot_scalar
+capabilities { }
+
+func increment(x: i32) -> i32 {
+entry:
+  %next:i32 = add %x, 1
+  return %next
+}
+
+export func add(a: i32, b: i32) -> i32 {
+entry:
+  %value:i32 = add %a, %b
+  return %value
+}
+
+export func choose(flag: i32, a: i32, b: i32) -> i32 {
+entry:
+  %negative:bool = i32.lt_s %flag, 0
+  br_if %negative, first, second
+first:
+  return %a
+second:
+  %value:i32 = @increment(%b)
+  return %value
+}
+
+export func fold_empty(seed: i32) -> i32 {
+entry:
+  %out:i32 = loop.fold.i32 @increment, %seed, 0
+  return %out
+}
+
+export func fold_five(seed: i32) -> i32 {
+entry:
+  %out:i32 = loop.fold.i32 @increment, %seed, 5
+  return %out
+}
+
+export func quotient(a: i32, b: i32) -> i32 {
+entry:
+  %value:i32 = i32.div_s %a, %b
+  return %value
+}
