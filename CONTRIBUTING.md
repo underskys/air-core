@@ -37,5 +37,7 @@ Read:
 - [THREAT_MODEL.md](THREAT_MODEL.md)
 - [CONFORMANCE.md](CONFORMANCE.md)
 - [AGENTS.md](AGENTS.md)
+
+for more information contact fk.lichink@gmail.com
 - [AIR Layer Manifest](spec/AIR_LAYER_MANIFEST.md)
 - [AIR Platform Contract](spec/AIR_PLATFORM_CONTRACT.md)
