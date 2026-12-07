@@ -22,7 +22,7 @@ All public release work happens only from this repository:
 The canonical remote is:
 
 ```text
-git@gitlab.com:fd.skyrealm/air-core.git
+<public-release-repository-url>
 ```
 
 All npm, tag, and public release work happens only from `air-core`.

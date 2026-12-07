@@ -1,0 +1,11 @@
+module aot_import
+capabilities { debug }
+effects { debug.metric <= 1 }
+
+extern debug.metric(id: i32, value: i32) -> void
+
+export func report_value(value: i32) -> i32 {
+entry:
+  @debug.metric(0, %value)
+  return %value
+}

@@ -1,0 +1,24 @@
+module aot_state
+state cell:i32[1] = fill 7
+capabilities { }
+
+export func read_cell() -> i32 {
+entry:
+  %value:i32 = state.get cell, 0
+  return %value
+}
+
+export func write_then_read(value: i32) -> i32 {
+entry:
+  state.set cell, 0, %value
+  %stored:i32 = state.get cell, 0
+  return %stored
+}
+
+export func write_then_divide(value: i32, divisor: i32) -> i32 {
+entry:
+  state.set cell, 0, %value
+  %stored:i32 = state.get cell, 0
+  %quotient:i32 = i32.div_s %stored, %divisor
+  return %quotient
+}

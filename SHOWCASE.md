@@ -57,7 +57,7 @@ generated bundles, heavy assets, or private review artifacts.
 
 The visual showcase gallery lives in
 [docs/showcase/README.md](docs/showcase/README.md). It is the public-clean
-place for AIR Control Plane, Airon, AIR Tetris, AIR Voxel, AIR World, TimeRift,
+place for AIR Control Plane, Airon, AIR Tetris, AIR Voxel, AIR World,
 and other host-composed demo screenshots after media safety review.
 
 Do not duplicate screenshots in this root showcase file unless the images are

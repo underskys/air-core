@@ -45,7 +45,7 @@ Hosts own:
 | AIR Tetris | alpha layout | `docs/showcase/assets/air-tetris/` | `npm run demo:tetris:check` |
 | AIR Voxel | alpha layout | `docs/showcase/assets/air-voxel/` | `npm run demo:voxel:check` |
 | AIR World | experimental alpha layout | `docs/showcase/assets/air-world/` | `npm run demo:world:check` |
-| TimeRift | concept | `docs/showcase/assets/timerift/` | pending |
+| Host-composed mapping demo | concept | `docs/showcase/assets/host-composed-mapping/` | pending |
 
 ## Gallery Entries
 
@@ -131,11 +131,11 @@ parameters. The host composes and renders the world.
 - Known limitations: experimental layout only; public-clean source and
   screenshot evidence are still pending.
 
-### TimeRift
+### Host-composed mapping demo
 
 Status: concept.
 
-TimeRift is an AR/map/time-world concept. AIR owns bounded state transitions
+This is a host-composed mapping concept. AIR owns bounded state transitions
 and policy logic. The host owns AR/map rendering, device capabilities, assets,
 and user interaction.
 
@@ -143,7 +143,7 @@ and user interaction.
   evidence, and output intents.
 - What the host owns: AR APIs, map rendering, sensors, device capabilities,
   assets, UI, storage, network, and platform authority.
-- Screenshot path placeholder: `docs/showcase/assets/timerift/`.
+- Screenshot path placeholder: `docs/showcase/assets/host-composed-mapping/`.
 - Run/check command: pending public-clean runnable package.
 - Known limitations: concept entry only; no screenshot approved yet.
 
